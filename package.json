@@ -1,0 +1,9 @@
+{
+  "name": "laa-tanamor",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {"dev":"vite --host 0.0.0.0 --port 3000", "build":"vite build", "preview":"vite preview --host 0.0.0.0"},
+  "dependencies": {"@supabase/supabase-js":"2.49.4"},
+  "devDependencies": {"vite":"6.1.0"}
+}
